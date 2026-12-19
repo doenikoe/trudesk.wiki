@@ -26,7 +26,7 @@
 - [ ] Exported **PDF reports** reflect accurate data for the selected period and filter criteria.
 
 ## 6. E2E
-- [ ] **100% of high-priority scenarios** in [[UAT-Test-Scenarios]] pass.
+- [ ] **100% of high-priority scenarios** in [[Test-Scenarios]] pass.
 - [ ] Zero unresolved critical (*blocker* or *severity-1*) defects remain open.
 - [ ] [[Deployment-Guide]] and [[User-Manual-Quickstart]] are complete and verified on a clean environment.
 
